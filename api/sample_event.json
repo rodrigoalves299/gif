@@ -1,0 +1,1470 @@
+{
+  "origin": true,
+  "tooltip": "",
+  "description": "",
+  "label": "",
+  "type": "eventData",
+  "uri": "/providers/OMNIbusWebGUI/datasources/any/datasets/eventData/items/628527502",
+  "relatedItemsUri": "/providers/OMNIbusWebGUI/datasources/any/datasets/eventData/items/628527502/relatedItems",
+  "background-color": "#f43439",
+  "foreground-color": "#000000",
+  "datasource": "OMNIBUS",
+  "typeLabel": "",
+  "id": "628527502",
+  "properties": [
+    {
+      "displayValue": "INC000005737414",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "IncidentId",
+      "label": "IncidentId",
+      "value": "INC000005737414"
+    },
+    {
+      "displayValue": "12/08/2026 04:17",
+      "valueState": "ok",
+      "valueType": "datetime",
+      "id": "FirstOccurrence",
+      "label": "Primeira Ocorrência",
+      "value": 1786508236000
+    },
+    {
+      "displayValue": "NS01SMSROE2",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "Node",
+      "label": "Nó",
+      "value": "NS01SMSROE2"
+    },
+    {
+      "displayValue": "Perda de Gerencia - Site:[NodeB NS01SMSROE2] (AFAELBTS)(SOOS)",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "Summary",
+      "label": "Resumo",
+      "value": "Perda de Gerencia - Site:[NodeB NS01SMSROE2] (AFAELBTS)(SOOS)"
+    },
+    {
+      "displayValue": "Heartbeat Failure_LAN Error/Communication Error,Communications alarm",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "AlarmAdditionalText",
+      "label": "AlarmAdditionalText",
+      "value": "Heartbeat Failure_LAN Error/Communication Error,Communications alarm"
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "AdditionalText",
+      "label": "AdditionalText",
+      "value": ""
+    },
+    {
+      "displayValue": "NDB.ERI.SM..NS01SMSROE2",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "Description",
+      "label": "Description",
+      "value": "NDB.ERI.SM..NS01SMSROE2"
+    },
+    {
+      "displayValue": "12/08/2026 04:17",
+      "valueState": "ok",
+      "valueType": "datetime",
+      "id": "LastOccurrence",
+      "label": "Última Ocorrência",
+      "value": 1786508236000
+    },
+    {
+      "displayValue": "[ImpFlag=20]Global_AberturaIncidentesPDG(Criado),[ImpFlag=1]Global_AnalisePdG_SOOS,[ImpFlag=6]Global_AnalisePdG_SOOS,(AFAELBTS)[ImpFlag=0]ERIXG_Coleta_Claro",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "PolicyTracker",
+      "label": "PolicyTracker",
+      "value": "[ImpFlag=20]Global_AberturaIncidentesPDG(Criado),[ImpFlag=1]Global_AnalisePdG_SOOS,[ImpFlag=6]Global_AnalisePdG_SOOS,(AFAELBTS)[ImpFlag=0]ERIXG_Coleta_Claro"
+    },
+    {
+      "displayValue": "NodeB NS01SMSROE2",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "AlertGroup",
+      "label": "Grupo de Alerta",
+      "value": "NodeB NS01SMSROE2"
+    },
+    {
+      "displayValue": "12/08/2026 04:18",
+      "valueState": "ok",
+      "valueType": "datetime",
+      "id": "AggregationFirst",
+      "label": "AggregationFirst",
+      "value": 1786508309000
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "AlertId",
+      "label": "AlertId",
+      "value": 0
+    },
+    {
+      "displayValue": "NodeB NS01SMSROE2",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "AlertKey",
+      "label": "Chave de Alerta",
+      "value": "NodeB NS01SMSROE2"
+    },
+    {
+      "displayValue": "Ericsson",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "Manufacturer",
+      "label": "Manufacturer",
+      "value": "Ericsson"
+    },
+    {
+      "displayValue": "Alarme=[Heartbeat Failure],ID=[762131652],DataNetcool=[12-08-2026 01:17:16],Site=[NS01SMSROE2],Setor=[NodeB NS01SMSROE2],origem=[ENM4_MCK]",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "WorkInfoNotes",
+      "label": "WorkInfoNotes",
+      "value": "Alarme=[Heartbeat Failure],ID=[762131652],DataNetcool=[12-08-2026 01:17:16],Site=[NS01SMSROE2],Setor=[NodeB NS01SMSROE2],origem=[ENM4_MCK]"
+    },
+    {
+      "displayValue": "12/08/2026 01:17:16",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "AlarmDescription",
+      "label": "AlarmDescription",
+      "value": "12/08/2026 01:17:16"
+    },
+    {
+      "displayValue": "OSSEricssonXG-HDP",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "Agent",
+      "label": "Agente",
+      "value": "OSSEricssonXG-HDP"
+    },
+    {
+      "displayValue": "762131652",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "SourceAlarmSerial",
+      "label": "SourceAlarmSerial",
+      "value": "762131652"
+    },
+    {
+      "displayValue": "3",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "EventId",
+      "label": "ID do Evento",
+      "value": "3"
+    },
+    {
+      "displayValue": "OSSEricssonXG-HDPNodeB NS01SMSROE2AFAELBTS1",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "Identifier",
+      "label": "Identificador",
+      "value": "OSSEricssonXG-HDPNodeB NS01SMSROE2AFAELBTS1"
+    },
+    {
+      "displayValue": "762131652",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "AlarmeId",
+      "label": "AlarmeId",
+      "value": "762131652"
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "MinutosDelayAbertINC",
+      "label": "MinutosDelayAbertINC",
+      "value": 0
+    },
+    {
+      "displayValue": "ENM4_MCK",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "origem",
+      "label": "origem",
+      "value": "ENM4_MCK"
+    },
+    {
+      "displayValue": "3",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "QtdSetores",
+      "label": "QtdSetores",
+      "value": 3
+    },
+    {
+      "displayValue": "SMSRO",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "Region",
+      "label": "Region",
+      "value": "SMSRO"
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "Site",
+      "label": "Site",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ARSDescription",
+      "label": "ARSDescription",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ARSDetailedDescription",
+      "label": "ARSDetailedDescription",
+      "value": ""
+    },
+    {
+      "displayValue": "No",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "Acknowledged",
+      "label": "Reconhecido",
+      "value": 0
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "AdvCorrCauseType",
+      "label": "AdvCorrCauseType",
+      "value": 0
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "AdvCorrServerName",
+      "label": "AdvCorrServerName",
+      "value": ""
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "AdvCorrServerSerial",
+      "label": "AdvCorrServerSerial",
+      "value": 0
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "AffectedDevicesCount",
+      "label": "AffectedDevicesCount",
+      "value": 0
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "AlarmName_t",
+      "label": "AlarmName_t",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "AlarmType_t",
+      "label": "AlarmType_t",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "Anel",
+      "label": "Anel",
+      "value": ""
+    },
+    {
+      "displayValue": "CO_SP1",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "AssignedGroup",
+      "label": "AssignedGroup",
+      "value": "CO_SP1"
+    },
+    {
+      "displayValue": "Claro",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "AssignedSupportCompany",
+      "label": "AssignedSupportCompany",
+      "value": "Claro"
+    },
+    {
+      "displayValue": "RE_MOVEL CLUSTER SAO PAULO",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "AssignedSupportOrganization",
+      "label": "AssignedSupportOrganization",
+      "value": "RE_MOVEL CLUSTER SAO PAULO"
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "BSM_Identity",
+      "label": "Identidade_BSM",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "CIName",
+      "label": "CIName",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "CatOperTier1",
+      "label": "CatOperTier1",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "CatOperTier2",
+      "label": "CatOperTier2",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "CatOperTier3",
+      "label": "CatOperTier3",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "CatProdTier1",
+      "label": "CatProdTier1",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "CatProdTier2",
+      "label": "CatProdTier2",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "CatProdTier3",
+      "label": "CatProdTier3",
+      "value": ""
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "CatalogoFlag",
+      "label": "CatalogoFlag",
+      "value": 0
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "CauseType",
+      "label": "CauseType",
+      "value": 0
+    },
+    {
+      "displayValue": "Default Class",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "Class",
+      "label": "Classe",
+      "value": 0
+    },
+    {
+      "displayValue": "PGD",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ClassId",
+      "label": "ClassId",
+      "value": "PGD"
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "datetime",
+      "id": "CollectionFirst",
+      "label": "CollectionFirst",
+      "value": 0
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "CorrScore",
+      "label": "CorrScore",
+      "value": 0
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "Customer",
+      "label": "Cliente",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "Diario",
+      "label": "Diario",
+      "value": ""
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "datetime",
+      "id": "DisplayFirst",
+      "label": "DisplayFirst",
+      "value": 0
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "datetime",
+      "id": "EMSDate",
+      "label": "EMSDate",
+      "value": 0
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "EMSDateRaw",
+      "label": "EMSDateRaw",
+      "value": ""
+    },
+    {
+      "displayValue": "Claro",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "Enterprise",
+      "label": "Enterprise",
+      "value": 1
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "EquipOff",
+      "label": "EquipOff",
+      "value": ""
+    },
+    {
+      "displayValue": "864.000",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "ExpireTime",
+      "label": "HoraExp",
+      "value": 864000
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ExtendedAttr",
+      "label": "ExtendedAttr",
+      "value": ""
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "Flag_ReadyToOpenIncident",
+      "label": "Flag_ReadyToOpenIncident",
+      "value": 0
+    },
+    {
+      "displayValue": "No",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "Flash",
+      "label": "Indicador Luminoso",
+      "value": 0
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "Gerencia",
+      "label": "Gerencia",
+      "value": ""
+    },
+    {
+      "displayValue": "1",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "Grade",
+      "label": "Grau",
+      "value": 1
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITMApplLabel",
+      "label": "ITMApplLabel",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITMDisplayItem",
+      "label": "ITMDisplayItem",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITMEventData",
+      "label": "ITMEventData",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITMHostname",
+      "label": "ITMHostname",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITMIntType",
+      "label": "ITMIntType",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITMPort",
+      "label": "ITMPort",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITMResetFlag",
+      "label": "ITMResetFlag",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITMSitFullName",
+      "label": "ITMSitFullName",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITMSitGroup",
+      "label": "ITMSitGroup",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITMSitOrigin",
+      "label": "ITMSitOrigin",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITMSitType",
+      "label": "ITMSitType",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITMStatus",
+      "label": "ITMStatus",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITMThruNode",
+      "label": "ITMThruNode",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITMTime",
+      "label": "ITMTime",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITSM_Assigned_Group",
+      "label": "ITSM_Assigned_Group",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITSM_Assigned_Support_Company",
+      "label": "ITSM_Assigned_Support_Company",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITSM_Assigned_Support_Organization",
+      "label": "ITSM_Assigned_Support_Organization",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITSM_CIName",
+      "label": "ITSM_CIName",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITSM_Categorization_Tier_1",
+      "label": "ITSM_Categorization_Tier_1",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITSM_Categorization_Tier_2",
+      "label": "ITSM_Categorization_Tier_2",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITSM_Categorization_Tier_3",
+      "label": "ITSM_Categorization_Tier_3",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITSM_Impact",
+      "label": "ITSM_Impact",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITSM_Notes",
+      "label": "ITSM_Notes",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITSM_Product_Categorization_Tier_1",
+      "label": "ITSM_Product_Categorization_Tier_1",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITSM_Product_Categorization_Tier_2",
+      "label": "ITSM_Product_Categorization_Tier_2",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITSM_Product_Categorization_Tier_3",
+      "label": "ITSM_Product_Categorization_Tier_3",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITSM_Summary",
+      "label": "ITSM_Summary",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITSM_TimeOpenIncident",
+      "label": "ITSM_TimeOpenIncident",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITSM_TimeResolveIncident",
+      "label": "ITSM_TimeResolveIncident",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ITSM_Urgency",
+      "label": "ITSM_Urgency",
+      "value": ""
+    },
+    {
+      "displayValue": "20",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "ImpactFlag",
+      "label": "ImpactFlag",
+      "value": 20
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "IncidentType",
+      "label": "IncidentType",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "InterfaceDescription",
+      "label": "InterfaceDescription",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "InterfaceDescriptionSec",
+      "label": "InterfaceDescriptionSec",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "InterfacePri",
+      "label": "InterfacePri",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "InterfaceSec",
+      "label": "InterfaceSec",
+      "value": ""
+    },
+    {
+      "displayValue": "12/08/2026 04:18",
+      "valueState": "ok",
+      "valueType": "datetime",
+      "id": "InternalLast",
+      "label": "ÚltInterno",
+      "value": 1786508309000
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "LocalNodeAlias",
+      "label": "AliasNóLocal",
+      "value": ""
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "LocalObjRelate",
+      "label": "LocalObjRelate",
+      "value": 0
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "LocalPriObj",
+      "label": "ObjPriLocal",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "LocalRootObj",
+      "label": "ObjRaizLocal",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "LocalSecObj",
+      "label": "ObjSegLocal",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "LocalTertObj",
+      "label": "LocalTertObj",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "Location",
+      "label": "Local",
+      "value": ""
+    },
+    {
+      "displayValue": "Impact",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "Manager",
+      "label": "Gerenciador",
+      "value": "Impact"
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "Model",
+      "label": "Model",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ModelSec",
+      "label": "ModelSec",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "NEType",
+      "label": "NEType",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "Network",
+      "label": "Network",
+      "value": ""
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "NetworkAssureAlarmId",
+      "label": "NetworkAssureAlarmId",
+      "value": 0
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "NetworkAssureHost",
+      "label": "NetworkAssureHost",
+      "value": ""
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "NetworkAssurePort",
+      "label": "NetworkAssurePort",
+      "value": 0
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "NetworkSec",
+      "label": "NetworkSec",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "NetworkType",
+      "label": "NetworkType",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "NetworkTypeSec",
+      "label": "NetworkTypeSec",
+      "value": ""
+    },
+    {
+      "displayValue": "Unknown",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "NmosCauseType",
+      "label": "TipoCausaNmos",
+      "value": 0
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "NmosDomainName",
+      "label": "NmosDomainName",
+      "value": ""
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "NmosEntityId",
+      "label": "NmosEntityId",
+      "value": 0
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "NmosEventMap",
+      "label": "NmosEventMap",
+      "value": ""
+    },
+    {
+      "displayValue": "Managed",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "NmosManagedStatus",
+      "label": "NmosManagedStatus",
+      "value": 0
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "NmosObjInst",
+      "label": "InstObjNmos",
+      "value": 0
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "NmosSerial",
+      "label": "Serial Nmos",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "NodeAlias",
+      "label": "Alias do Nó",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "NodeSec",
+      "label": "NodeSec",
+      "value": ""
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "OldRow",
+      "label": "OldRow",
+      "value": 0
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "OriginalSeverity",
+      "label": "OriginalSeverity",
+      "value": 0
+    },
+    {
+      "displayValue": "Public",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "OwnerGID",
+      "label": "GID Proprietário",
+      "value": 0
+    },
+    {
+      "displayValue": "Root User",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "OwnerUID",
+      "label": "UID Proprietário",
+      "value": 0
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "PhysicalCard",
+      "label": "Placa Física",
+      "value": ""
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "PhysicalPort",
+      "label": "Porta Física",
+      "value": 0
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "PhysicalSlot",
+      "label": "Slot Físico",
+      "value": 0
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "Poll",
+      "label": "Sondagem",
+      "value": 0
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "ProbeSubSecondId",
+      "label": "ProbeSubSecondId",
+      "value": 0
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "ProcessReq",
+      "label": "ReqProcesso",
+      "value": 0
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "RANSharing",
+      "label": "RANSharing",
+      "value": ""
+    },
+    {
+      "displayValue": "-1",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "RANSharingFlag",
+      "label": "RANSharingFlag",
+      "value": -1
+    },
+    {
+      "displayValue": "20",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "RemedyFlag",
+      "label": "RemedyFlag",
+      "value": 20
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "RemoteNodeAlias",
+      "label": "AliasNóRemoto",
+      "value": ""
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "RemoteObjRelate",
+      "label": "RemoteObjRelate",
+      "value": 0
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "RemotePriObj",
+      "label": "ObjPriRemoto",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "RemoteRootObj",
+      "label": "ObjRaizRemoto",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "RemoteSecObj",
+      "label": "ObjSegRemoto",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "RemoteTertObj",
+      "label": "RemoteTertObj",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "RequestId",
+      "label": "RequestId",
+      "value": ""
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "datetime",
+      "id": "ResolutionDate",
+      "label": "ResolutionDate",
+      "value": 0
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "SequentialNumber",
+      "label": "SequentialNumber",
+      "value": ""
+    },
+    {
+      "displayValue": "628527502",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "Serial",
+      "label": "Serial",
+      "value": 628527502
+    },
+    {
+      "displayValue": "AGG_P",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "ServerName",
+      "label": "Nome Servidor",
+      "value": "AGG_P"
+    },
+    {
+      "displayValue": "628527502",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "ServerSerial",
+      "label": "Serial Servidor",
+      "value": 628527502
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "Service",
+      "label": "Serviço",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "status",
+      "id": "Severity",
+      "label": "Gravidade",
+      "value": {
+        "image": "/ibm/console/webtop/graphicconversions/themes/oneui/severity/5.png",
+        "tooltip": "Crítico",
+        "id": "Severity5",
+        "label": "Crítico",
+        "value": 5
+      }
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "SiteGroup",
+      "label": "SiteGroup",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "State",
+      "label": "State",
+      "value": ""
+    },
+    {
+      "displayValue": "12/08/2026 04:37",
+      "valueState": "ok",
+      "valueType": "datetime",
+      "id": "StateChange",
+      "label": "Alteração de Estado",
+      "value": 1786509431000
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "StateDetails",
+      "label": "StateDetails",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "StateSec",
+      "label": "StateSec",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "Status",
+      "label": "Status",
+      "value": ""
+    },
+    {
+      "displayValue": "Normal",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "SuppressEscl",
+      "label": "SuprEsc",
+      "value": 0
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "SuppressServerName",
+      "label": "SuppressServerName",
+      "value": ""
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "SuppressServerSerial",
+      "label": "SuppressServerSerial",
+      "value": 0
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "SysUpTime",
+      "label": "SysUpTime",
+      "value": 0
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "TECDate",
+      "label": "TECDate",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "TECFQHostname",
+      "label": "TECFQHostname",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "TECHostname",
+      "label": "TECHostname",
+      "value": ""
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "TECRepeatCount",
+      "label": "TECRepeatCount",
+      "value": 0
+    },
+    {
+      "displayValue": "1",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "Tally",
+      "label": "Contagem",
+      "value": 1
+    },
+    {
+      "displayValue": "Not in Task List",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "TaskList",
+      "label": "Lista de Tarefas",
+      "value": 0
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "TemipFlag",
+      "label": "TemipFlag",
+      "value": 0
+    },
+    {
+      "displayValue": "Problem",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "Type",
+      "label": "Tipo",
+      "value": 1
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "URL",
+      "label": "URL",
+      "value": ""
+    },
+    {
+      "displayValue": "",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "X733CorrNotif",
+      "label": "NotifCorrX733",
+      "value": ""
+    },
+    {
+      "displayValue": "Not Defined",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "X733EventType",
+      "label": "TipoEventoX733",
+      "value": 0
+    },
+    {
+      "displayValue": "Not Defined",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "X733ProbableCause",
+      "label": "CausaProvX733",
+      "value": 0
+    },
+    {
+      "displayValue": "Heartbeat Failure",
+      "valueState": "ok",
+      "valueType": "string",
+      "id": "X733SpecificProb",
+      "label": "ProbEspecifX733",
+      "value": "Heartbeat Failure"
+    },
+    {
+      "displayValue": "0",
+      "valueState": "ok",
+      "valueType": "int",
+      "id": "gwflag",
+      "label": "gwflag",
+      "value": 0
+    }
+  ]
+}

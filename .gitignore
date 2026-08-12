@@ -3,3 +3,11 @@ dist
 .DS_Store
 *.local
 .vite
+
+# Python / API
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
