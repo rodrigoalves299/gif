@@ -258,28 +258,73 @@ body {
   text-overflow: ellipsis;
 }
 
-.card-remove {
+/* Estrela de favorito (canto superior esquerdo) */
+.card-fav {
   position: absolute;
   top: 6px;
-  right: 6px;
-  width: 22px;
-  height: 22px;
-  border-radius: 50%;
+  left: 6px;
+  width: 24px;
+  height: 24px;
   border: none;
-  background: var(--border);
+  background: transparent;
   color: var(--text-dim);
   font-size: 1rem;
   line-height: 1;
   cursor: pointer;
   opacity: 0;
-  transition: opacity 0.15s, background 0.15s;
+  transition: opacity 0.15s, color 0.15s, transform 0.1s;
 }
 
-.card:hover .card-remove {
+.card:hover .card-fav {
   opacity: 1;
 }
 
-.card-remove:hover {
+.card-fav.on {
+  opacity: 1;
+  color: #f5b301;
+}
+
+.card-fav:hover {
+  transform: scale(1.2);
+  color: #f5b301;
+}
+
+/* Botões de ação (canto superior direito): trocar/limpar ícone e remover */
+.card-tools {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  display: flex;
+  gap: 4px;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+
+.card:hover .card-tools {
+  opacity: 1;
+}
+
+.card-tool {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  border: none;
+  background: var(--border);
+  color: var(--text-dim);
+  font-size: 0.8rem;
+  line-height: 1;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: background 0.15s, color 0.15s;
+}
+
+.card-tool:hover {
+  background: var(--bg-card-hover);
+  color: var(--text);
+}
+
+.card-tool.danger:hover {
   background: var(--danger);
   color: #fff;
 }

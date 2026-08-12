@@ -3,8 +3,17 @@ import { tools as configTools } from './tools.js'
 
 const STORAGE_KEY = 'dashboard.customTools'
 const THEME_KEY = 'dashboard.theme'
+const FAV_KEY = 'dashboard.favorites'
+const RECENT_KEY = 'dashboard.recents'
+const LOGO_KEY = 'dashboard.logos'
 
-// Deriva um domínio limpo a partir da URL para exibir e buscar o favicon.
+const MAX_RECENTS = 6
+
+// Chave única de uma ferramenta (id para customizadas, url para as da lista base).
+function keyOf(tool) {
+  return tool.id || tool.url
+}
+
 function domainOf(url) {
   try {
     return new URL(url).hostname.replace(/^www\./, '')
@@ -20,34 +29,134 @@ function faviconOf(url) {
     : ''
 }
 
-// Card individual de ferramenta. Mostra o ícone (emoji ou favicon) e o nome.
-function ToolCard({ tool, onRemove }) {
+function loadJSON(key, fallback) {
+  try {
+    return JSON.parse(localStorage.getItem(key)) ?? fallback
+  } catch {
+    return fallback
+  }
+}
+
+// Redimensiona uma imagem enviada para 64x64 antes de guardar (economiza espaço).
+function fileToLogo(file) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader()
+    reader.onload = () => {
+      const img = new Image()
+      img.onload = () => {
+        const size = 64
+        const canvas = document.createElement('canvas')
+        canvas.width = size
+        canvas.height = size
+        const ctx = canvas.getContext('2d')
+        // Encaixa a imagem mantendo a proporção ("contain").
+        const scale = Math.min(size / img.width, size / img.height)
+        const w = img.width * scale
+        const h = img.height * scale
+        ctx.drawImage(img, (size - w) / 2, (size - h) / 2, w, h)
+        resolve(canvas.toDataURL('image/png'))
+      }
+      img.onerror = reject
+      img.src = reader.result
+    }
+    reader.onerror = reject
+    reader.readAsDataURL(file)
+  })
+}
+
+function ToolCard({
+  tool,
+  logo,
+  isFav,
+  onToggleFav,
+  onSetLogo,
+  onClearLogo,
+  onRemove,
+  onOpen,
+}) {
   const [imgError, setImgError] = useState(false)
+  const fileRef = useRef(null)
   const domain = domainOf(tool.url)
+  const k = keyOf(tool)
+
+  function pickLogo(e) {
+    e.preventDefault()
+    e.stopPropagation()
+    fileRef.current?.click()
+  }
+
+  async function handleFile(e) {
+    const file = e.target.files?.[0]
+    e.target.value = ''
+    if (!file) return
+    try {
+      const dataUrl = await fileToLogo(file)
+      onSetLogo(k, dataUrl)
+    } catch {
+      alert('Não foi possível carregar essa imagem.')
+    }
+  }
 
   return (
-    <a className="card" href={tool.url} target="_blank" rel="noreferrer">
-      {tool.custom && (
-        <button
-          className="card-remove"
-          title="Remover"
-          onClick={(e) => {
-            e.preventDefault()
-            onRemove(tool.id)
-          }}
-        >
-          ×
+    <a className="card" href={tool.url} target="_blank" rel="noreferrer" onClick={() => onOpen(k)}>
+      <button
+        className={'card-fav' + (isFav ? ' on' : '')}
+        title={isFav ? 'Remover dos favoritos' : 'Adicionar aos favoritos'}
+        onClick={(e) => {
+          e.preventDefault()
+          e.stopPropagation()
+          onToggleFav(k)
+        }}
+      >
+        {isFav ? '★' : '☆'}
+      </button>
+
+      <div className="card-tools">
+        <button className="card-tool" title="Trocar ícone" onClick={pickLogo}>
+          🖼
         </button>
-      )}
+        {logo && (
+          <button
+            className="card-tool"
+            title="Remover ícone personalizado"
+            onClick={(e) => {
+              e.preventDefault()
+              e.stopPropagation()
+              onClearLogo(k)
+            }}
+          >
+            ↺
+          </button>
+        )}
+        {tool.custom && (
+          <button
+            className="card-tool danger"
+            title="Remover ferramenta"
+            onClick={(e) => {
+              e.preventDefault()
+              e.stopPropagation()
+              onRemove(tool.id)
+            }}
+          >
+            ×
+          </button>
+        )}
+      </div>
+      <input
+        ref={fileRef}
+        type="file"
+        accept="image/*"
+        hidden
+        onChange={handleFile}
+      />
+
       <div className="card-icon">
-        {tool.icon ? (
+        {logo ? (
+          <img src={logo} alt="" />
+        ) : tool.icon ? (
           <span className="emoji">{tool.icon}</span>
         ) : !imgError && domain ? (
-          <img
-            src={faviconOf(tool.url)}
-            alt=""
-            onError={() => setImgError(true)}
-          />
+          <img src={faviconOf(tool.url)} alt="" onError={() => setImgError(true)} />
         ) : (
           <span className="emoji">{(tool.name[0] || '?').toUpperCase()}</span>
         )}
@@ -61,14 +170,8 @@ function ToolCard({ tool, onRemove }) {
   )
 }
 
-// Modal para adicionar uma ferramenta pela interface (salva no navegador).
 function AddModal({ onClose, onAdd }) {
-  const [form, setForm] = useState({
-    name: '',
-    url: '',
-    category: '',
-    desc: '',
-  })
+  const [form, setForm] = useState({ name: '', url: '', category: '', desc: '' })
   const nameRef = useRef(null)
 
   useEffect(() => {
@@ -93,11 +196,7 @@ function AddModal({ onClose, onAdd }) {
 
   return (
     <div className="modal-backdrop" onClick={onClose}>
-      <form
-        className="modal"
-        onClick={(e) => e.stopPropagation()}
-        onSubmit={submit}
-      >
+      <form className="modal" onClick={(e) => e.stopPropagation()} onSubmit={submit}>
         <h2>Adicionar ferramenta</h2>
         <label>
           Nome
@@ -105,7 +204,7 @@ function AddModal({ onClose, onAdd }) {
             ref={nameRef}
             value={form.name}
             onChange={(e) => setForm({ ...form, name: e.target.value })}
-            placeholder="Ex.: Jira"
+            placeholder="Ex.: Grafana"
           />
         </label>
         <label>
@@ -122,7 +221,7 @@ function AddModal({ onClose, onAdd }) {
           <input
             value={form.category}
             onChange={(e) => setForm({ ...form, category: e.target.value })}
-            placeholder="Ex.: Produtividade"
+            placeholder="Ex.: Monitoramento"
           />
         </label>
         <label>
@@ -147,32 +246,26 @@ function AddModal({ onClose, onAdd }) {
 }
 
 export default function App() {
-  const [customTools, setCustomTools] = useState(() => {
-    try {
-      return JSON.parse(localStorage.getItem(STORAGE_KEY)) || []
-    } catch {
-      return []
-    }
-  })
+  const [customTools, setCustomTools] = useState(() => loadJSON(STORAGE_KEY, []))
+  const [favorites, setFavorites] = useState(() => loadJSON(FAV_KEY, []))
+  const [recents, setRecents] = useState(() => loadJSON(RECENT_KEY, {}))
+  const [logos, setLogos] = useState(() => loadJSON(LOGO_KEY, {}))
   const [query, setQuery] = useState('')
   const [activeCat, setActiveCat] = useState('Todas')
   const [showAdd, setShowAdd] = useState(false)
-  const [theme, setTheme] = useState(
-    () => localStorage.getItem(THEME_KEY) || 'dark',
-  )
+  const [theme, setTheme] = useState(() => localStorage.getItem(THEME_KEY) || 'dark')
   const searchRef = useRef(null)
 
   // Persistência
-  useEffect(() => {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(customTools))
-  }, [customTools])
-
+  useEffect(() => localStorage.setItem(STORAGE_KEY, JSON.stringify(customTools)), [customTools])
+  useEffect(() => localStorage.setItem(FAV_KEY, JSON.stringify(favorites)), [favorites])
+  useEffect(() => localStorage.setItem(RECENT_KEY, JSON.stringify(recents)), [recents])
+  useEffect(() => localStorage.setItem(LOGO_KEY, JSON.stringify(logos)), [logos])
   useEffect(() => {
     document.documentElement.dataset.theme = theme
     localStorage.setItem(THEME_KEY, theme)
   }, [theme])
 
-  // Atalho: "/" foca a busca; "Esc" limpa.
   useEffect(() => {
     function onKey(e) {
       if (e.key === '/' && document.activeElement !== searchRef.current) {
@@ -208,7 +301,6 @@ export default function App() {
     })
   }, [allTools, query, activeCat])
 
-  // Agrupa por categoria para exibição.
   const grouped = useMemo(() => {
     const map = new Map()
     for (const t of filtered) {
@@ -219,13 +311,50 @@ export default function App() {
     return [...map.entries()].sort((a, b) => a[0].localeCompare(b[0]))
   }, [filtered])
 
-  function removeTool(id) {
-    setCustomTools((prev) => prev.filter((t) => t.id !== id))
-  }
+  const favSet = useMemo(() => new Set(favorites), [favorites])
 
-  function addTool(tool) {
-    setCustomTools((prev) => [...prev, tool])
+  const favTools = useMemo(
+    () => favorites.map((k) => allTools.find((t) => keyOf(t) === k)).filter(Boolean),
+    [favorites, allTools],
+  )
+
+  const recentTools = useMemo(() => {
+    return Object.entries(recents)
+      .sort((a, b) => b[1] - a[1])
+      .map(([k]) => allTools.find((t) => keyOf(t) === k))
+      .filter(Boolean)
+      .slice(0, MAX_RECENTS)
+  }, [recents, allTools])
+
+  const showSpecial = activeCat === 'Todas' && !query.trim()
+
+  // Handlers
+  const toggleFav = (k) =>
+    setFavorites((prev) => (prev.includes(k) ? prev.filter((x) => x !== k) : [...prev, k]))
+  const setLogo = (k, dataUrl) => setLogos((prev) => ({ ...prev, [k]: dataUrl }))
+  const clearLogo = (k) =>
+    setLogos((prev) => {
+      const next = { ...prev }
+      delete next[k]
+      return next
+    })
+  const recordOpen = (k) => setRecents((prev) => ({ ...prev, [k]: Date.now() }))
+  const removeTool = (id) => {
+    setCustomTools((prev) => prev.filter((t) => t.id !== id))
+    setFavorites((prev) => prev.filter((k) => k !== id))
   }
+  const addTool = (tool) => setCustomTools((prev) => [...prev, tool])
+
+  const cardProps = (t) => ({
+    tool: t,
+    logo: logos[keyOf(t)],
+    isFav: favSet.has(keyOf(t)),
+    onToggleFav: toggleFav,
+    onSetLogo: setLogo,
+    onClearLogo: clearLogo,
+    onRemove: removeTool,
+    onOpen: recordOpen,
+  })
 
   return (
     <div className="app">
@@ -270,6 +399,28 @@ export default function App() {
       </nav>
 
       <main className="content">
+        {showSpecial && favTools.length > 0 && (
+          <section className="group">
+            <h2 className="group-title">★ Favoritos</h2>
+            <div className="grid">
+              {favTools.map((t) => (
+                <ToolCard key={'fav-' + keyOf(t)} {...cardProps(t)} />
+              ))}
+            </div>
+          </section>
+        )}
+
+        {showSpecial && recentTools.length > 0 && (
+          <section className="group">
+            <h2 className="group-title">🕘 Recentes</h2>
+            <div className="grid">
+              {recentTools.map((t) => (
+                <ToolCard key={'rec-' + keyOf(t)} {...cardProps(t)} />
+              ))}
+            </div>
+          </section>
+        )}
+
         {grouped.length === 0 ? (
           <div className="empty">
             <p>Nenhuma ferramenta encontrada.</p>
@@ -283,11 +434,7 @@ export default function App() {
               <h2 className="group-title">{cat}</h2>
               <div className="grid">
                 {items.map((t) => (
-                  <ToolCard
-                    key={t.id || t.url}
-                    tool={t}
-                    onRemove={removeTool}
-                  />
+                  <ToolCard key={keyOf(t)} {...cardProps(t)} />
                 ))}
               </div>
             </section>
@@ -296,13 +443,10 @@ export default function App() {
       </main>
 
       <footer className="foot">
-        {allTools.length} ferramentas · edite <code>src/tools.js</code> para
-        gerenciar a lista base
+        {allTools.length} ferramentas · edite <code>src/tools.js</code> para gerenciar a lista base
       </footer>
 
-      {showAdd && (
-        <AddModal onClose={() => setShowAdd(false)} onAdd={addTool} />
-      )}
+      {showAdd && <AddModal onClose={() => setShowAdd(false)} onAdd={addTool} />}
     </div>
   )
 }
