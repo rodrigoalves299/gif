@@ -1,9 +1,9 @@
 {
-  "name": "external-tools-dashboard",
+  "name": "maeldeck",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Dashboard para acessar ferramentas externas de forma rápida e fácil",
+  "description": "MaelDeck — painel de acesso rápido às suas ferramentas externas",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

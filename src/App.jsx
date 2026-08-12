@@ -232,7 +232,7 @@ export default function App() {
       <header className="topbar">
         <div className="brand">
           <span className="logo">⚡</span>
-          <span>Dashboard de Ferramentas</span>
+          <span>MaelDeck</span>
         </div>
         <div className="search-wrap">
           <input

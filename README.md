@@ -1,6 +1,6 @@
-# Dashboard de Ferramentas
+# ⚡ MaelDeck
 
-Um dashboard simples e rápido para acessar suas ferramentas externas em um só lugar.
+Seu painel de acesso rápido às ferramentas externas — todas em um só lugar.
 Feito com **React + Vite**.
 
 ![Feito com React + Vite](https://img.shields.io/badge/React-Vite-6366f1)
